@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takipçi Satın Al | Ucuz ve Güvenilir</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f9f9f9, #eef2f3);
+      margin: 0;
+      padding: 0;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2c3e50, #34495e);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.7rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin: 15px 0 0;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .product:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    }
+
+    .product h3 {
+      margin-top: 0;
+      font-size: 1.4rem;
+      color: #2c3e50;
+    }
+
+    .price {
+      color: #27ae60;
+      font-size: 24px;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+
+    .buy-button {
+      display: inline-block;
+      padding: 14px 28px;
+      background: linear-gradient(135deg, #27ae60, #2ecc71);
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .buy-button:hover {
+      background: linear-gradient(135deg, #219150, #27ae60);
+      transform: scale(1.08);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+      color: #777;
+      background: #f1f1f1;
+      margin-top: 50px;
+    }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 999;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-content {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      max-width: 420px;
+      width: 90%;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      animation: fadeIn 0.4s ease-in-out;
+    }
+
+    .modal-content h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .iban-box {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 15px 0;
+      font-weight: bold;
+      color: #27ae60;
+      word-wrap: break-word;
+    }
+
+    input[type="text"] {
+      width: 90%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .submit-btn {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 12px 24px;
+      background: #27ae60;
+      color: white;
+      border-radius: 25px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .submit-btn:hover {
+      background: #219150;
+    }
+
+    .close-btn {
+      margin-top: 10px;
+      display: inline-block;
+      padding: 8px 16px;
+      background: #e74c3c;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .close-btn:hover {
+      background: #c0392b;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Takipçi Satın Al</h1>
+  <p>En ucuz, en güvenilir takipçi hizmeti</p>
+</header>
+
+<div class="container">
+  <div class="product">
+    <h3>Instagram 100 Takipçi</h3>
+    <p>Gerçek ve aktif kullanıcılar</p>
+    <p class="price">₺4.99</p>
+    <button class="buy-button" onclick="openModal('Instagram 100 Takipçi - ₺4.99')">Satın Al</button>
+  </div>
+
+  <div class="product">
+    <h3>Instagram 1000 Takipçi</h3>
+    <p>Kaliteli ve hızlı teslimat</p>
+    <p class="price">₺29.99</p>
+    <button class="buy-button" onclick="openModal('Instagram 1000 Takipçi - ₺29.99')">Satın Al</button>
+  </div>
+
+  <div class="product">
+    <h3>TikTok 500 Takipçi</h3>
+    <p>Anında gönderim</p>
+    <p class="price">₺14.99</p>
+    <button class="buy-button" onclick="openModal('TikTok 500 Takipçi - ₺14.99')">Satın Al</button>
+  </div>
+
+  <div class="product">
+    <h3>YouTube 1000 Abone</h3>
+    <p>Garantili ve uzun süreli</p>
+    <p class="price">₺49.99</p>
+    <button class="buy-button" onclick="openModal('YouTube 1000 Abone - ₺49.99')">Satın Al</button>
+  </div>
+</div>
+
+<footer>
+  © 2025 TakipciMarket. Tüm hakları saklıdır.
+</footer>
+
+<!-- Modal -->
+<div id="paymentModal" class="modal">
+  <div class="modal-content">
+    <h2>Havale / EFT Bilgileri</h2>
+    <p id="selectedProduct"></p>
+    <div class="iban-box">
+      IBAN: TR82 0006 2000 7640 0006 9873 79 <br>
+      İsim: Kaan Çakır
+    </div>
+    <p>Lütfen havale açıklamasına ürün adını yazınız.</p>
+
+    <!-- Kullanıcı hesap ismini giriyor -->
+    <input type="text" id="customerName" placeholder="Kendi hesap isminizi giriniz">
+
+    <div>
+      <a class="submit-btn" onclick="confirmPurchase()">Bilgileri Gönder</a>
+      <a class="close-btn" onclick="closeModal()">Kapat</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openModal(product) {
+    document.getElementById("selectedProduct").innerText = "Seçilen Ürün: " + product;
+    document.getElementById("paymentModal").style.display = "flex";
+  }
+  function closeModal() {
+    document.getElementById("paymentModal").style.display = "none";
+  }
+  function confirmPurchase() {
+    const name = document.getElementById("customerName").value.trim();
+    if (name === "") {
+      alert("Lütfen hesap isminizi giriniz!");
+      return;
+    }
+    alert("Teşekkürler " + name + "! Ödeme bilgilerinizi aldık. Lütfen havale işlemini tamamlayınız.");
+    closeModal();
+  }
+</script>
+
+</body>
+</html>
